@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palette Extractor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Palette Extractor</h1>
+      <p class="subtitle">Drop an image to pull its primary, secondary, and accent colors.</p>
+    </header>
+
+    <section id="dropzone" class="dropzone" aria-label="Image upload area">
+      <input type="file" id="fileInput" accept="image/*" hidden />
+      <div class="dropzone-inner">
+        <p class="dropzone-title">Drag &amp; drop an image here</p>
+        <p class="dropzone-hint">or <button type="button" id="browseBtn" class="link-btn">browse files</button></p>
+      </div>
+    </section>
+
+    <section id="preview" class="preview" hidden>
+      <div class="preview-header">
+        <div class="preview-meta">
+          <img id="thumbnail" class="thumbnail" alt="" />
+          <h2 id="imageName" class="preview-title"></h2>
+        </div>
+        <div class="preview-actions">
+          <button type="button" id="downloadBtn" class="primary-btn">Download PNG</button>
+          <button type="button" id="resetBtn" class="reset-btn">Change image</button>
+        </div>
+      </div>
+      <div id="paletteRows" class="palette-rows"></div>
+      <p id="paletteHint" class="palette-hint" hidden>Tap any swatch to copy its hex code</p>
+    </section>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
